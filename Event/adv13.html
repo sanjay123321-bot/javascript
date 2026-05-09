@@ -1,0 +1,45 @@
+<html>     
+   <head>     
+      <script type = "text/javascript">     
+        
+            var img = null;     
+            function init(){      
+               img = document.getElementById('myimg');    
+               img.style.position = 'relative';         
+               img.style.left = '50px';       
+            }         
+            function moveRight(){      
+               img.style.left = parseInt(    
+               img.style.left) + 100 + 'px';      
+            } 
+			function moveLeft(){      
+               img.style.left = parseInt(    
+               img.style.left) + -100 + 'px';      
+            } 	
+function moveBottom(){      
+               img.style.bottom = parseInt(    
+               img.style.bottom) + 100 + 'px';      
+            } 	
+function moveUp(){      
+               img.style.Top = parseInt(    
+               img.style.Top) + -100 + 'px';      
+            } 			
+            window.onload = init;      
+       
+      </script>     
+   </head>     
+       
+   <body>     
+      <form>     
+         <img id = "myimg" src = "indiagate.jpg" />     
+         <center>    
+            <p>Click the below button to move the image right</p>     
+         <input type = "button" value = "right" onclick = "moveRight();" /> 
+<input type = "button" value = "Left" onclick = "moveLeft();" /> 
+<input type = "button" value = "bottom" onclick = "moveBottom();" />  
+<input type = "button" value = "Top" onclick = "moveUp();" />   		 
+      </center>     
+      </form>    
+   </body>    
+       
+</html>  

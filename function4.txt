@@ -1,0 +1,58 @@
+<html>
+<head><title> check age</title>
+<script>
+function check()
+{ 
+var age;
+
+age= Number(document.formcalc.n1.value);
+if(age>50)
+{  
+document.formcalc.result.value="old age";
+}  
+else if(age>21)
+{
+document.formcalc.result.value="young age";
+}
+else if(age>0)
+{
+document.formcalc.result.value="tiny age";
+}
+else
+{
+document.formcalc.result.value="invalid";
+}
+}
+</script>
+<style>
+body
+{
+background-color:yellow;
+color:blue;
+}
+h1
+{
+color:red;
+}
+table{
+border-width:2px;
+border-color:red;
+border-style:solid;
+}
+
+</style>
+
+</head>
+<body>
+<h1> check age program</h1>
+<form name="formcalc"  method="post">
+<table>
+<tr><td>enter a Age:</td><td><input type="text" name="n1" size="10"></td></tr>
+<tr><td>show age status:</td><td><input type="text" name="result" size="10"></td></tr>
+<tr><td><input type="button"  value="check age" onClick="check()"></td>
+<td><input type="reset"  value="clear"></td></tr>
+</table>
+</form>
+</body>
+</html>
+

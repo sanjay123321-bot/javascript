@@ -1,0 +1,33 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+  <title>querySelectorAll Example</title>  
+  <style>  
+    .highlight {  
+      font-weight: bold;  
+      color: blue;  
+    }  
+	#a{
+	font-weight: bold;  
+      color: green; 
+	
+	}
+  </style>  
+</head>  
+<body>  
+  <h2 class="highlight">Heading One</h2>  
+  <h2 class="highlight">Heading Two</h2>  
+  <h2 id="a">Heading Three</h2>  
+   <h2>Heading Three</h2> 
+  <script>  
+   const elements = document.querySelectorAll('.highlight');  
+   elements.forEach((element) => {  
+  element.style.color = 'red';  
+    });  
+	const elements1 = document.querySelectorAll('#a');  
+   elements1.forEach((element) => {  
+  element.style.color = 'pink';  
+    });
+  </script>  
+</body>  
+</html>  

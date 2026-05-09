@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+//Declaring class
+class Employee
+  {
+//Initializing an object
+    constructor(id,name,course)
+    {
+      this.id=id;
+      this.name=name;
+	  this.course=course;
+    }
+//Declaring method
+    detail()
+    {
+  document.writeln(this.id+" "+this.name+" "+this.course+"<br>")
+    }
+  }
+//passing object to a variable 
+var e1=new Employee(101,"Martin Roy","fullstack");
+var e2=new Employee(102,"Duke William","dca");
+e1.detail(); //calling method
+e2.detail();
+</script>
+
+</body>
+</html>

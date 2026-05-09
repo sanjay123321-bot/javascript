@@ -1,0 +1,10 @@
+<html>
+<body>
+<script>  
+emp={id:102,name:"Shyam Kumar",salary:40000}  
+document.write(emp.id+" "+emp.name+" "+emp.salary); 
+emp1={id:103,name:"ram Kumar",salary:50000}  
+document.write(emp1.id+" "+emp1.name+" "+emp1.salary);  
+</script>
+</body>
+</html>

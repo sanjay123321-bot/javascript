@@ -1,0 +1,21 @@
+<html>
+<head><title>java scrip</title>
+<script>
+//var num1=20;
+var num1=Number(prompt("enter the number"));
+if(num1%2==0)
+{
+alert("even number: "+ num1);
+
+}
+else
+{
+alert("odd number: "+ num1);
+
+}
+</script>
+</head>
+<body bgcolor="pink" text="blue">
+</body>
+</html>
+ 

@@ -1,0 +1,42 @@
+<html>
+<head><title>java scrip</title>
+</head>
+<body>
+<script>
+var weekdy=5;
+if(weekdy==1)
+{
+document.write("monday");
+}
+else if(weekdy==2)
+{
+document.write("tuesday");
+}
+else if(weekdy==3)
+{
+document.write("wednesday");
+}
+else if(weekdy==4)
+{
+document.write("thursday");
+}
+else if(weekdy==5)   
+	{  
+document.write("friday");
+}
+else if(weekdy==6)
+{
+document.write("saturday");
+}
+else if(weekdy==7)
+{
+document.write("sunday");
+}
+else
+{
+document.write("weedday only 1 to 7,try again");
+}
+</script>
+</body>
+</html>
+

@@ -1,0 +1,189 @@
+<html><head> <title> form validation</title>
+<script>
+
+function checkdata()
+{
+
+var name = document.forms["RegForm"]["Name"]; 
+var address = document.forms["RegForm"]["Address"]; 	
+var email = document.forms["RegForm"]["EMail"];
+var password = document.forms["RegForm"]["Password"];  	
+    var phone = document.forms["RegForm"]["Telephone"];  
+    var course =  document.forms["RegForm"]["Subject"]; 
+	var day =  document.forms["RegForm"]["day"]; 
+	var month =  document.forms["RegForm"]["month"]; 
+	var year =  document.forms["RegForm"]["year"]; 
+	var umsex = document.forms["RegForm"]["msex"];
+	var ufsex = document.forms["RegForm"]["fsex"]; 
+	var english = document.forms["RegForm"]["en"];
+	var nonenglish = document.forms["RegForm"]["nonen"];
+	
+
+if (name.value == "" || name.value==null)                                  
+    { 
+        window.alert("Please enter your name."); 
+        name.focus(); 
+        return false; 
+    } 
+if (address.value == "" || address.value==null)                               
+    { 
+        window.alert("Please enter your address."); 
+        address.focus(); 
+        return false; 
+    } 
+       
+    if (email.value == "" || email.value==null)                                   
+    { 
+        window.alert("Please enter a valid e-mail address."); 
+        email.focus(); 
+		return false; 
+    } 	
+	if (password.value == "" || password.value==null)                        
+    { 
+        window.alert("Please enter your password"); 
+        password.focus(); 
+        return false; 
+    } 
+   
+    if (phone.value == "" || phone.value==null)                           
+    { 
+        window.alert("Please enter your telephone number."); 
+        phone.focus(); 
+        return false; 
+    } 
+ if(phone.value.length<8 || phone.value.length>8)
+{
+window.alert("telephone number at least 8 digit");
+phone.focus(); 
+return false;
+}
+if(isNaN(phone.value))
+	{
+		window.alert("telephone number only 0 to 9 digit");
+phone.focus(); 	
+		return false;
+	}
+   
+    if (course.selectedIndex < 0)                  
+    { 
+        alert("Please enter your course."); 
+        course.focus(); 
+        return false; 
+    } 
+		if (day.selectedIndex < 0)                  
+    { 
+        alert("Please select your  day."); 
+        day.focus(); 
+        return false; 
+    } 
+	if (month.selectedIndex < 0)                  
+    { 
+        alert("Please select your month."); 
+        month.focus(); 
+        return false; 
+    } 
+	if (year.selectedIndex < 0)                  
+    { 
+        alert("Please select your year."); 
+        year.focus(); 
+        return false; 
+    } 
+   if(umsex.checked==0 && ufsex.checked==0)
+{
+alert('Select Male/Female');
+return false;
+}
+if(english.checked==0 && nonenglish.checked==0)
+{
+alert('Select English/Non English');
+
+return false;
+}
+	
+return true;
+}
+</script>
+</head>
+<body>
+
+<h1> REGISTRATION FORM </h1>           
+<form name="RegForm" action="submit.html"  method="post"> 
+ <table><tr><td>Name:</td><td> <input type="text" size="35" name="Name"> </td></tr> 
+ <tr><td> Address:</td><td> <input type="text" size="35" name="Address">  </td></tr> 
+     <tr><td>E-mail Address: </td><td><input type="email" size="35" name="EMail">  </td></tr> 
+	 <tr><td>Password:</td><td> <input type="password" size="35" name="Password"> </td></tr> 
+    <tr><td>Telephone:</td><td> <input type="text" size="35" name="Telephone"> </td></tr>   
+           
+    <tr><td>SELECt COURSE  </td><td>  
+        <select type="text" value="" name="Subject"> 
+            <option>BTECH</option> 
+            <option>BBA</option> 
+            <option>BCA</option> 
+            <option>B.COM</option> 
+            <option>GEEKFORGEEKS</option> 
+        </select></td></tr>  
+		<tr><td>SELECT DOB  </td><td>Day: 
+        <select type="text" value="" name="day"> 
+            <option>1</option> 
+			<option>2</option> 
+            <option>3</option> 
+            <option>4</option> 
+            <option>5</option> 
+			<option>6</option> 
+            <option>7</option> 
+            <option>8</option> 
+            <option>9</option> 
+            <option>10</option> 
+			<option>11</option> 
+            <option>12</option> 
+            <option>13</option> 
+            <option>14</option> 
+            <option>15</option> 
+			<option>16</option> 
+            <option>17</option> 
+            <option>18</option> 
+            <option>19</option> 
+            <option>20</option> 
+			<option>21</option> 
+            <option>22</option> 
+            <option>23</option> 
+            <option>24</option> 
+            <option>25</option> 
+			<option>26</option> 
+            <option>27</option> 
+            <option>28</option> 
+            <option>29</option> 
+            <option>30</option> 
+			 <option>31</option>
+        </select>
+		Month:<select type="text" value="" name="month"> 
+            <option>Jan</option> 
+            <option>feb</option> 
+            <option>march</option> 
+            <option>april</option> 
+            <option>may</option> 
+			<option>June</option> 
+            <option>july</option> 
+            <option>august</option> 
+            <option>september</option> 
+            <option>october</option> 
+			<option>november</option> 
+            <option>december</option> 
+             </select>
+		Year:<select type="text" value="" name="year"> 
+            <option>2010</option> 
+            <option>2011</option> 
+            <option>2012</option> 
+            <option>2013</option> 
+            <option>2014</option> 
+        </select></td></tr>
+		<tr><td>Sex:</td><td><input type="radio" name="msex" value="Male" />Male<input type="radio" name="fsex" value="Female" />Female</td></tr>
+<tr><td>Language:</td><td><input type="checkbox" name="en" value="en" />English<input type="checkbox" name="nonen" value="noen" />Non English</td></tr>
+		<tr><td><input type="button" value="submit" onclick="checkdata()"/></td><td><input type="reset" value="clear" name="Reset"></td></tr> 
+
+</table>
+
+</form>
+
+</body>
+</html>

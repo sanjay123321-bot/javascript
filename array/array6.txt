@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+
+<script>
+const fruits = ["banana", "apple", "mango","orange","papaya","grapes"];
+document.write(fruits,"<br>");
+fruits.push("Kiwi");
+document.write(fruits,"<br>");
+fruits.shift();
+document.write(fruits,"<br>");
+fruits.unshift("Lemon");
+document.write(fruits,"<br>");
+
+const myGirls = ["Cecilie", "Lone"];
+const myBoys = ["Emil", "Tobias", "Linus"];
+const myChildren = myGirls.concat(myBoys);
+document.write(myChildren,"<br>");
+
+
+const arr1 = ["Cecilie", "Lone"];
+const arr2 = ["Emil", "Tobias", "Linus"];
+const arr3 = ["Robin", "Morgan"];
+const totalarray = arr1.concat(arr2, arr3);
+
+document.write(totalarray,"<br>");
+
+</script>
+
+</body>
+</html>

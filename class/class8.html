@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+class CompanyName
+{
+  constructor()
+  {
+    this.company="Nipstec Limited";
+  }
+}
+class Employee extends CompanyName {
+  constructor(id,name) {
+   super();
+    this.id=id;
+    this.name=name;
+  } 
+}	
+var emp = new Employee(1,"nishant");
+document.write(emp.id+" "+emp.name+" "+emp.company+"<br>");
+var emp1 = new Employee(2,"sanjit");
+document.write(emp1.id+" "+emp1.name+" "+emp1.company);
+</script>
+
+</body>
+</html>

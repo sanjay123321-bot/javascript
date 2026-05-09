@@ -1,0 +1,67 @@
+<html>
+<head><title>Week days</title>
+<script>
+function calculate()
+{ 
+var weekday;
+weekday= Number(document.formcalc.n1.value);
+switch(weekday)
+{  
+case 1:  
+document.formcalc.result.value="monday";
+break;  
+case 2:  
+ document.formcalc.result.value="tue"; 
+break;  
+case 3:  
+ 
+document.formcalc.result.value="wed";
+break;
+case 4:  
+
+document.formcalc.result.value="thr";
+break;  
+case 5:  
+  
+document.formcalc.result.value="fri";
+break;  
+case 6:  
+
+document.formcalc.result.value="sat";
+break; 
+case 7:  
+document.formcalc.result.value="sun";
+break;  
+ 
+default:  
+  
+document.formcalc.result.value="invalid"; 
+break;
+}  
+}
+</script>
+<style>
+body
+{
+background-color:yellow;
+color:blue;
+}
+h1
+{
+color:red;
+}
+</style>
+
+</head>
+<body>
+<h1> check age program</h1>
+<form name="formcalc"  method="post">
+<table>
+<tr><td>enter a weekday:</td><td><input type="text" name="n1" size="10"></td></tr>
+<tr><td>show weekday name:</td><td><input type="text" name="result" size="10"></td></tr>
+<tr><td><input type="button"  value="check week" onclick="calculate()"></td>
+<td><input type="reset"  value="clear"></td></tr>
+</table>
+</form>
+</body>
+</html>

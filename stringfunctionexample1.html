@@ -1,0 +1,39 @@
+<html><head><title>check age</title>
+
+<script>
+function check()
+{
+ var fname,lname;
+fname=document.formcalc.n1.value;
+lname=document.formcalc.n2.value;
+document.write(fname.length+"<BR/>");
+
+document.write("Bold text:   "+fname.bold()+"<BR/>");
+
+document.write("Uppercase text:   "+fname.toUpperCase()+"<BR/>");
+
+document.write("Length: "+fname.length+"<br>");
+document.write("Length: "+fname.charAt(0)+"<br>"); 
+document.write("Length: "+fname.charCodeAt(0)+"<br>"); 
+document.write("Length: "+fname.at(2)+"<br>"); 
+document.write("Length: "+fname[2]+"<br>");  
+
+document.write("String:  "+fname.slice(-6)+"<BR/>");
+document.write(fname.concat(" ",lname));
+
+
+}
+</script>
+
+</head>
+<body bgcolor="pink">
+<h1> check age</h1>
+<form name="formcalc"  method="post">
+<table bgcolor="yellow" border="3">
+<tr><td>Enter first name:</td><td><input type="text" name="n1" size="70"></td></tr>
+<tr><td>Enter Last name</td><td><input type="text" name="n2" size="70"></td></tr>
+<tr><td></td><td><input type="button"  value="show string details" onClick="check()"></td></tr>
+</table>
+</form>
+</body>
+</html>

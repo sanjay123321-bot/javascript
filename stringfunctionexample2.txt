@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head><title>simple calculator</title>
+<script>
+function check()
+{
+var fname=document.formage.n1.value;
+document.formage.result.value=fname.toUpperCase();
+}
+function check1()
+{
+var fname=document.formage.n1.value;
+document.formage.result.value=fname.toLowerCase();
+}
+</script>
+</head>
+<body>
+<form name="formage" method="post">
+<table>
+<tr><td>Enter name:</td><td><input type="text" name="n1" size="10"></td></tr>
+
+<tr><td>result:</td><td><input type="text" name="result" size="30"></td></tr>
+<tr><td></td><td><input type="button" value="upper" onclick="check()"></td></tr>
+<tr><td></td><td><input type="button" value="lower" onclick="check1()"></td></tr>
+</table>
+</form>
+</html>

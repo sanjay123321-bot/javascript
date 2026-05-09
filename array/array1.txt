@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+
+<script>
+const cars = ["Saab", "Volvo", "BMW"];
+document.write(cars[0],"<br>");
+document.write(cars[2],"<br>");
+document.write(cars,"<br>");
+cars[0] = "Opel";
+document.write(cars,"<br>");
+document.write(cars.toString(),"<br>");
+var size = cars.length;
+document.write(" array size: ",size,"<br>");
+document.write(" array size: ",cars.length,"<br>");
+</script>
+
+</body>
+</html>

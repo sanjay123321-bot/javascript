@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+
+<script>
+const numbers = [45, 4, 9, 16, 25];
+
+let txt = "";
+numbers.forEach(myFunction);
+document.write(txt,"<br>");
+
+function myFunction(value, index, array) {
+  txt += value + "</br>"; 
+}
+
+const numbers2 = numbers.map(myFunction1);
+
+document.write(numbers2,"</br>");
+
+function myFunction1(value, index, array)
+ {
+  return value * 2;
+}
+
+const newArr = numbers.flatMap((x) => x * 2);
+document.write(newArr,"</br>");
+
+const over18 = numbers.filter(myFunction2);
+
+function myFunction2(value, index, array)
+ {
+  return value > 18;
+  }
+document.write(over18,"</br>");
+
+let sum = numbers.reduce(myFunction3);
+function myFunction3(total, value, index, array) {
+  return total + value;
+}
+document.write(sum,"</br>");
+
+let allOver18 = numbers.every(myFunction4);
+
+function myFunction4(value, index, array) 
+{
+  return value > 18;
+}
+document.write(allOver18,"</br>");
+</script>
+
+</body>
+</html>

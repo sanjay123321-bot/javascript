@@ -1,0 +1,33 @@
+<html>
+<head><title>java scrip</title>
+
+<script>
+var age=28;
+if(age>50)
+{
+
+alert("old age");
+}
+else if(age>=21)
+{
+
+alert("young age");
+}
+else if(age>10)
+{
+alert("tiny age");
+}
+else if(age>0)
+{
+alert("chield age");
+}
+else
+{
+alert("invalid age");
+}
+</script>
+</head>
+<body>
+</body>
+</html>
+ 

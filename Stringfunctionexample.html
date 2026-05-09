@@ -1,0 +1,41 @@
+<html>
+<head><title>Week days</title>
+<script>
+function calculate()
+{ 
+var name;
+name= document.formcalc.n1.value;
+ 
+document.formcalc.result.value=name.toUpperCase();
+
+
+document.formcalc.result1.value=name.length; 
+ 
+}
+</script>
+<style>
+body
+{
+background-color:yellow;
+color:blue;
+}
+h1
+{
+color:red;
+}
+</style>
+
+</head>
+<body>
+<h1> check age program</h1>
+<form name="formcalc"  method="post">
+<table>
+<tr><td>enter name:</td><td><input type="text" name="n1" size="10"></td></tr>
+<tr><td>show uppername:</td><td><input type="text" name="result" size="10"></td></tr>
+<tr><td>length name:</td><td><input type="text" name="result1" size="10"></td></tr>
+<tr><td><input type="button"  value="click" onclick="calculate()"></td>
+<td><input type="reset"  value="clear"></td></tr>
+</table>
+</form>
+</body>
+</html>

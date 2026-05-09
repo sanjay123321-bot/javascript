@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+
+<form target="_self">
+<script>
+const fruits = ["Banana", "Orange", "Apple"];
+document.write(fruits);
+
+function myFunction()
+ {
+  fruits.push("Lemon");
+document.write(fruits);
+}
+</script>
+
+<button onclick="myFunction()">Add Fruit</button>
+</form>
+</body>
+</html>

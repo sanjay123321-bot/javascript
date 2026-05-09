@@ -1,0 +1,22 @@
+<html>  
+<head><title>Exception Handling</title></head>  
+<body>
+
+<script>  
+var emp_address = {  
+    fullAddress: function() {  
+        return this.company + " " + this.city+" "+this.state;  
+    }  
+}  
+var address = {  
+    company:"Nipstec Limited",  
+    city:"Noida",  
+    state:"UP",  
+  
+}  
+  
+document.writeln(emp_address.fullAddress.call(address));   
+document.writeln(emp_address.fullAddress.apply(address));</script>    
+
+</body>  
+</html>   

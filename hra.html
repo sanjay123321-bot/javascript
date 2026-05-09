@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Salary Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        input {
+            width: 100%;
+            padding: 6px;
+            margin: 6px 0;
+        }
+        button {
+            width: 100%;
+            padding: 8px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        h2 {
+            text-align: center;
+        }
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Employee Salary Calculator</h2>
+
+    <label>Employee Name:</label>
+    <input type="text" id="ename">
+
+    <label>Basic Salary:</label>
+    <input type="number" id="basic">
+
+    <label>TA (Travel Allowance):</label>
+    <input type="number" id="ta">
+
+    <label>DA (Dearness Allowance):</label>
+    <input type="number" id="da">
+
+    <label>HRA (House Rent Allowance):</label>
+    <input type="number" id="hra">
+
+    <label>PF (Provident Fund):</label>
+    <input type="number" id="pf">
+
+    <label>Tax:</label>
+    <input type="number" id="tax">
+
+    <button onclick="calculateSalary()">Calculate Net Salary</button>
+
+    <div class="result" id="output"></div>
+</div>
+
+<script>
+function calculateSalary() {
+    let basic = parseFloat(document.getElementById("basic").value) || 0;
+    let ta = parseFloat(document.getElementById("ta").value) || 0;
+    let da = parseFloat(document.getElementById("da").value) || 0;
+    let hra = parseFloat(document.getElementById("hra").value) || 0;
+    let pf = parseFloat(document.getElementById("pf").value) || 0;
+    let tax = parseFloat(document.getElementById("tax").value) || 0;
+
+    let grossSalary = basic + ta + da + hra;
+    let deductions = pf + tax;
+    let netSalary = grossSalary - deductions;
+
+    document.getElementById("output").innerHTML =
+        "Gross Salary: ₹" + grossSalary + "<br>" +
+        "Total Deductions: ₹" + deductions + "<br>" +
+        "Net Salary: ₹" + netSalary;
+}
+</script>
+
+</body>
+</html>

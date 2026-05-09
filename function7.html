@@ -1,0 +1,17 @@
+<script>  
+var arr = [7, 5, 9, 1];  
+var max = Math.max.apply(null, arr);  
+document.writeln(max);  
+var min = Math.min.apply(null, arr);  
+document.writeln(min);  
+ 
+var array = [1,2,3,4];  
+var newarray=[5,6,7,8]  
+array.push.apply(array, newarray);  
+document.writeln(array);  
+ 
+var array1 = [1,2,3,4];  
+var newarray1=["One","Two","Three","Four"]  
+array1.push.apply(array1, newarray1);  
+document.writeln(array1);  
+</script>  

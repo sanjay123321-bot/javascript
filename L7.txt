@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript For Loop</h2>
+
+<script>
+
+var i=2;
+while(i<=20)
+{
+
+ document.write(i + "<br>");
+
+  i=i+2;
+}
+
+
+</script>
+
+</body>
+</html>

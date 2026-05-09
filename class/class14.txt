@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+class Moment extends Date {
+  constructor() {
+    super();
+  }}
+var m=new Moment();
+document.writeln("Current date:")
+document.writeln(m.getDate()+"-"+(m.getMonth()+1)+"-"+m.getFullYear());
+document.write("<br>");
+var m1=new Moment("August 15, 1947 20:22:10");
+document.writeln("Year value:")  
+document.writeln(m.getFullYear());  
+
+</script>
+
+</body>
+</html>

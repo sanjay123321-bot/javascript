@@ -1,0 +1,40 @@
+<html>
+<head><title>java scrip</title>
+<style>
+body{
+background-color:pink;
+}
+</style>
+
+</head>
+<body>
+
+<script>
+//program for calculator
+var n1=25;
+var n2=4;
+var add,sub,mult,div,rem;
+
+
+add=n1+n2;
+sub=n1-n2;
+mult=n1*n2;
+div=n1/n2;
+rem=n1%n2;
+
+
+document.write("n1 value is: ",n1,"<br>");
+document.write("n2 value is: " + n2,"<br>");
+document.write("total value is: ",add,"<br>");
+document.write("subtract value is: ",sub,"</br>");
+document.write("mult value is: ",mult,"</br>");
+document.write("divide value is: ",div,"</br>");
+document.write("remender value is: ",rem,"</br>");
+
+
+
+
+</script>
+<h1>java script program</h1>
+</body>
+</html>

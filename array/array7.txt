@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+
+<script>
+const fruits = ["Banana", "Orange", "Apple", "Mango", "Kiwi", "Papaya"];
+fruits.copyWithin(2, 0);
+document.write(fruits,"<br>");
+fruits.copyWithin(2,0,2)
+document.write(fruits,"<br>");
+fruits.splice(2, 0, "Lemon", "Kiwi");
+document.write(fruits,"<br>");
+fruits.splice(0, 1);
+document.write(fruits,"<br>");
+fruits.toSpliced(0, 1);
+document.write(fruits,"<br>");
+fruits.slice(1);
+document.write(fruits,"<br>");
+</script>
+
+</body>
+</html>

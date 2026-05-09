@@ -1,0 +1,18 @@
+<!DOCTYPE HTML>
+<HEAD>
+<TITLE>Date Functions</TITLE>
+</HEAD>
+<BODY>
+<SCRIPT type="text/javascript">
+var mydate= new Date();
+
+document.write("Today the date is:"+mydate.getDate()+"/"+ (mydate.getMonth()+1)+"/"+mydate.getFullYear()+ "<BR/>");
+document.write("date is:"+mydate.getDate()+"<br>");
+document.write("Month is:"+mydate.getMonth()+1+"<br>");
+document.write("Year is:"+mydate.getFullYear()+"<br>");
+
+
+document.write("The time is:"+mydate.getHours()+":" +mydate.getMinutes()+":"+mydate.getSeconds()+"<BR/>");
+</SCRIPT>
+</BODY>
+</HTML>

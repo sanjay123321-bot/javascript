@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+
+<script>
+const fruits = ["Apple", "Orange", "Apple", "Mango"];
+document.write(fruits,"<br>");
+let position = fruits.indexOf("Apple") + 1;
+document.write("Apple is found in position "+position,"<br>");
+fruits.includes("Mango"); // is true
+document.write(fruits,"<br>");
+fruits.sort();
+document.write(fruits,"<br>");
+fruits.reverse();
+document.write(fruits,"<br>");
+const months = ["Jan", "Feb", "Mar", "Apr"];
+const sorted = months.toSorted();
+
+document.write(sorted,"<br>");
+months.toReversed();
+document.write(months,"<br>");
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<html>
+<head><title>java scrip</title>
+
+</head>
+<body>
+<p id="demo"></p>
+<script>
+var age=13;
+if(age>=18)
+{
+document.getElementById("demo").innerHTML = "eligible for voter id";
+}
+else
+{
+
+document.getElementById("demo").innerHTML = "not eligible for voter id";
+}
+</script>
+</body>
+</html>
+ 
